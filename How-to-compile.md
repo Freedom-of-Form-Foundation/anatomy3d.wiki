@@ -11,3 +11,11 @@ In order to compile properly, you will need to have the latest version of `MSBui
 
 Now Godot 3 should be ready to run. Click the executable file you have downloaded for Godot and see the game engine!
 
+### Download the repository
+Download the repository. One way to do this is by making an empty folder and running `git clone https://github.com/Freedom-of-Form-Foundation/anatomy3d.git` inside the folder to download the repository. Alternatively, use the download button and unzip the file.
+
+### Opening the project in Godot 3
+Right-click the `project.godot` file and select "Open with...". Browse to where you installed the Godot executable and select it. Now the project will open in Godot 3. Take a moment while Godot loads the project.
+
+### Running the code
+Click the 'play' button in the top-right corner of the window to build and run the program.
