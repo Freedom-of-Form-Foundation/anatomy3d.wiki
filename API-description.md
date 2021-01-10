@@ -58,7 +58,7 @@ Now we create a cubic spline out of these points:
 ```
 CubicSpline1D boneRadius = new CubicSpline1D(radiusPoints);
 ```
-We can use this function in place of the number that we used previously for the radius of the bone.
+We can use this mathematical object in place of the number that we used previously for the radius of the bone.
 ```
 var bone = new Anatomy.Bones.LongBone(centerLine, boneRadius);
 ```
