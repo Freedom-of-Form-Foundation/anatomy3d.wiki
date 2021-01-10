@@ -23,7 +23,7 @@ Now let's create a simple bone out of this line element.
 ```
 var bone = new Anatomy.Bones.LongBone(centerLine, 1.0f);
 ```
-This creates a `LongBone` object, with the `centerLine` describing its position and shape in space, with radius `1.0f`. You can change the radius to make the bone thicker or thinner.
+This creates a `LongBone` object, with the `centerLine` describing its position and shape in space, with cylindrical radius `1.0f` at all points across its length. You can change the radius to make the bone thicker or thinner.
 
 ### Displaying the bone
 Now that we have defined the bone, the engine can internally use it. However, it doesn't yet display. To do that, we have to tell Godot to display our object. We do this by first generating a mesh, and then converting this mesh to something Godot understands. Within the code file of a spatial node of Godot, you can write the following code to add a new mesh instance to the node that displays the bone.
