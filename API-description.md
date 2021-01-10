@@ -62,3 +62,5 @@ We can use this mathematical object in place of the number that we used previous
 ```
 var bone = new Anatomy.Bones.LongBone(centerLine, boneRadius);
 ```
+## Further reading
+To view the full code example file, take a look at [gui/ExampleBone.cs](https://github.com/Lathreas/anatomy3d/blob/master/gui/ExampleBone.cs).
