@@ -1,4 +1,4 @@
-_NOTE: The API is a work-in-progress, and this document might be incomplete or out-of-date._
+> NOTE: The API is a work-in-progress, and this document might be incomplete or out-of-date.
 
 # Introduction to the API
 In this example, we will create a single `LongBone` object and display it in Godot.
