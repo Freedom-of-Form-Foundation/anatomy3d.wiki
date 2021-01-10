@@ -52,7 +52,7 @@ radiusPoints.Add(1.0f, 0.3f);
 ```
 This creates a list of two points: at the start of the bone (at `0.0f`), the radius of the bone is `1.2f`. At the end of the bone (at `1.0f`), the radius is `0.3f`. You can add more points in-between, to create more complex shapes.
 
-> Note: the bone domain is defined from `0.0f` (start) to `1.0f` (end), so adding points outside of this range will not show up on the bone.
+> Note: the bone domain is defined from `0.0f` (start) to `1.0f` (end), so adding points outside of this domain will not show up on the bone.
 
 Now we create a cubic spline out of these points:
 ```
