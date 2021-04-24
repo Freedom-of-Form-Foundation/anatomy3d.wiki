@@ -13,7 +13,7 @@ Within method definitions, please briefly describe what each section of the code
 float a = -parameters[i]*dx + dy;
 float t = (x-x1)/dx;
 ```
-The comments should be written in the imperative form, so `Do something:` as opposed to `This code does something:`. These comments should end in a colon (`:`) to indicate that it describes the code after the comment. There should be a space between the slashes `//` and the sentence.
+The comments should be written in the imperative form, so `Do something:` as opposed to `This code does something:`. These comments should end in a colon (`:`) to indicate that it describes the code after the comment. There should be a single space between the slashes `//` and the sentence.
 
 Comment blocks that does not directly describe the code, but instead clarifies some useful fact of a piece of unintuitive code do not need to end in a colon (`:`), but can instead end in a period (`.`).
 
