@@ -7,7 +7,7 @@ When writing code, we use the following style:
 * The character limit for each line is 120 characters, unless the code is more readable when there is no wrap. This should be treated as exceptional cases, though. Comment blocks should always be wrapped at 120 characters.
 
 ### Commenting code
-Within method definitions, please briefly describe what each section of the code is about to do conceptually. This should be done preferably with a comment on a single line, unless more explanation is needed. This divides the code in easily readable chunks that describe the code's purpose. The comment shouldn't re-state what is already written in code; instead it should help the reader understand the code.
+Within method definitions, please briefly describe what each section of the code is about to do conceptually. This should be done preferably with a comment on a single line, unless more explanation is needed. This divides the code in easily readable chunks that describe the code's purpose. The comment shouldn't re-state what is already written in code; instead it should help the reader understand the code. This is essential to understand unintuitive or math-heavy code.
 ```
 // Calculate and return the interpolated value:
 float a = -parameters[i]*dx + dy;
