@@ -15,7 +15,7 @@ float t = (x-x1)/dx;
 ```
 The comments should be written in the imperative form, so `Do something:` as opposed to `This code does something:`. These comments should end in a colon (`:`) to indicate that it describes the code after the comment. There should be a single space between the slashes `//` and the sentence.
 
-Comment blocks that does not directly describe the code in the imperative form, but instead clarifies some useful fact of a piece of unintuitive code do not need to end in a colon (`:`), but can instead end in a period (`.`).
+Comment blocks that do not directly describe the code in the imperative form, but instead clarify some useful fact of a piece of unintuitive code do not need to end in a colon (`:`), but can instead end in a period (`.`).
 
 ### Everything else
 For all other conventions not described here, please refer to the C# standard style guide:
