@@ -21,3 +21,17 @@ Alternatively, open Godot 3 and when prompted to load a project, click `Import` 
 
 ### Running the code
 Click the 'play' button in the top-right corner of the window to build and run the program.
+
+# Developing using MonoDevelop
+Since a lot of the code-base is written in C#, you may want to use an IDE such as MonoDevelop to write code. To do this efficiently, you can follow the next steps to ensure it works nicely with Godot.
+
+### Install MonoDevelop
+Follow the instructions on https://www.monodevelop.com/download/ to install MonoDevelop.
+
+### Set up Godot integration
+To integrate with Godot, install the Godot extension for MonoDevelop. First, [download the appropriate .mpack file](https://github.com/godotengine/godot-monodevelop-addin/releases/tag/v1.1). Next, within MonoDevelop, in the top menu, go to Tools->Extensions to open the Extension Manager. A new window should pop up. Within this window, click "Install from file..." and select the .mpack file you just downloaded. You will be asked to confirm the install, click "Install".
+
+Now the Godot plugin should be installed. You may need to restart MonoDevelop for the changes to take effect.
+
+### Load MonoDevelop with the right project file
+To load the entire project, you must load the .sln file. This is located in the folder "anatomy3d/gui/AnatomyProject.sln". Either double-click this file to open it with MonoDevelop, or load this file from within MonoDevelop itself.
