@@ -4,8 +4,10 @@ For our initial demo program, we have decided to use the game engine [Godot 3](h
 ## Installing Godot 3
 First, you need to download Godot 3 from the website, at [https://godotengine.org/download](https://godotengine.org/download) for your respective platform. You will see that there are two versions, the "Standard version" and the "Mono version". Since we develop in C#, **you will need to download the version with `C#`-support**. This is the "Mono version". Mono an open-source, cross-platform framework for C#. Click the "64-bit" or "32-bit" button to download the Godot 3 game engine. Most users will need the "64-bit" version.
 
-### Installing MSBuild
+### Installing MSBuild on Windows
 In order to compile properly, you will need to have the latest version of `MSBuild` installed as well, which you can install from the Mono Project. Follow the instructions on [https://www.mono-project.com/download/stable/](https://www.mono-project.com/download/stable/) for your platform.
+
+Alternatively, on MX Linux (and probably most other Linuxes), install Mono-complete using your package manager or terminal.
 
 (Note: you might need to reboot your PC after installing the latest Mono version.)
 
