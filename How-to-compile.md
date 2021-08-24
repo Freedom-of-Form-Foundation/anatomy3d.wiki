@@ -7,7 +7,7 @@ First, you need to download Godot 3 from the website, at [https://godotengine.or
 ### Installing MSBuild on Windows
 In order to compile properly, you will need to have the latest version of `MSBuild` installed as well, which you can install from the Mono Project. Follow the instructions on [https://www.mono-project.com/download/stable/](https://www.mono-project.com/download/stable/) for your platform.
 
-Alternatively, on MX Linux (and probably most other Linuxes), install Mono-complete using your package manager or terminal.
+Alternatively, on MX Linux (and probably most other Linuxes), install Mono-complete and mono-xbuild using your package manager or terminal. (Further steps may be required, unknown at present)
 
 (Note: you might need to reboot your PC after installing the latest Mono version.)
 
